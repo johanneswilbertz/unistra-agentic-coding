@@ -1,4 +1,4 @@
-# Agentic Coding in VS Code with the UniStra AI API
+# Agentic coding in VS Code with the UniStra AI API
 
 This guide is intended for everyone who wants to start **agentic coding** with free models provided by the University of Strasbourg (UniStra). An AI agent works inside your code editor (here I am using VS Code). It can read your files, write code and run commands for you. You describe what you want in plain words. The agent does the work.
 
