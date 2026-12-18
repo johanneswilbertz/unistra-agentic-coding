@@ -1,0 +1,1 @@
+Create a python seaborn scatter plot of scientific publication per year in France and Germany, each country should be a different hue.
